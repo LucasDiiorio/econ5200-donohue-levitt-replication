@@ -1,4 +1,4 @@
-[ai-appendix.md](https://github.com/user-attachments/files/36504934/ai-appendix.md)
+
 # AI appendix | ECON 5200 replication study
 
 **Lucas Diiorio** · Donohue and Levitt (2001), *The Impact of Legalized Abortion on Crime*  
